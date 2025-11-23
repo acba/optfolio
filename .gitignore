@@ -1,0 +1,90 @@
+# --- Python ---
+# Byte-compiled / Otimizados / DLLs
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C e extensões compiladas
+*.so
+
+# Distribuição e Builds
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Ambientes Virtuais (Virtual Envs) ---
+# Padrões comuns de nomes para venvs
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Variáveis de Ambiente e Segredos ---
+# IMPORTANTE: Nunca envie chaves de API ou senhas
+.env
+.envexample
+
+# --- VS Code ---
+# Ignora configurações locais do usuário e histórico
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Histórico local do VS Code
+.history/
+
+# --- Testes e Qualidade de Código ---
+# Pytest
+.pytest_cache/
+
+# Coverage (Cobertura de testes)
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Type Checking (Mypy)
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# --- Linux e Arquivos de Sistema ---
+# Arquivos temporários e backups
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# --- Jupyter Notebooks (Opcional) ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- Logs ---
+*.log
