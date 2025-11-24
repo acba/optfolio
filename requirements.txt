@@ -7,3 +7,4 @@ pyportfolioopt
 plotly
 matplotlib
 scikit-learn
+openpyxl
